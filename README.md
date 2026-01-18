@@ -32,5 +32,12 @@ If you need more proof, I will explain you every line of code that I wrote and w
 
 - Proprietary, 100% custom system for scheduling appointments
 - Available time slot finder with conflict detection
-- Stats and reports based based on account's role
+- Stats and reports based on account's role
 
+
+
+# Run
+
+```
+$ py run-query.py ./appointment-scheduling/queries/demo.sql
+```
